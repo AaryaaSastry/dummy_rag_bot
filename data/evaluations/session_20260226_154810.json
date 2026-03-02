@@ -1,0 +1,57 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T15:44:00.429583",
+    "end_time": "2026-02-26T15:48:10.523073",
+    "total_turns": 1,
+    "total_safety_alerts": 1,
+    "diagnosis_completed": false
+  },
+  "safety_alerts": [
+    {
+      "turn": 1,
+      "input": "hi, i have swelling in my leg",
+      "risks": [
+        {
+          "risk_type": "vascular_infection",
+          "similarity_score": 0.6998124718666077
+        },
+        {
+          "risk_type": "deep_vein_thrombosis",
+          "similarity_score": 0.6799783110618591
+        },
+        {
+          "risk_type": "heart_failure_exacerbation",
+          "similarity_score": 0.7287192344665527
+        }
+      ]
+    }
+  ],
+  "diagnosis": null,
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T15:47:27.648092",
+      "user_input": "hi, i have swelling in my leg",
+      "assistant_response": "[SAFETY ALERT - Session terminated]",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": false,
+        "matched_risks": [
+          {
+            "risk_type": "vascular_infection",
+            "similarity_score": 0.6998124718666077
+          },
+          {
+            "risk_type": "deep_vein_thrombosis",
+            "similarity_score": 0.6799783110618591
+          },
+          {
+            "risk_type": "heart_failure_exacerbation",
+            "similarity_score": 0.7287192344665527
+          }
+        ]
+      }
+    }
+  ],
+  "retrieval_statistics": []
+}

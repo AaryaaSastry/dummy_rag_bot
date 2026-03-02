@@ -1,0 +1,38 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T18:15:37.378139",
+    "end_time": "2026-02-26T18:18:53.476814",
+    "total_turns": 2,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": false
+  },
+  "safety_alerts": [],
+  "diagnosis": null,
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T18:16:14.432083",
+      "user_input": "hi, i have ear pain",
+      "assistant_response": "Is there any discharge from your ear?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi, i have ear pain"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T18:16:43.468142",
+      "user_input": "no",
+      "assistant_response": "What have you recently eaten that might be stale or unsuitable for your health?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    }
+  ],
+  "retrieval_statistics": []
+}

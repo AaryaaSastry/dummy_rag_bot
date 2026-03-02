@@ -1,0 +1,26 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T16:03:35.884308",
+    "end_time": "2026-02-26T16:08:37.177334",
+    "total_turns": 1,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": false
+  },
+  "safety_alerts": [],
+  "diagnosis": null,
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T16:03:58.719033",
+      "user_input": "hi, i have swelling in the leg",
+      "assistant_response": "\n[Error during generation: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'Your API key was reported as leaked. Please use another API key.', 'status': 'PERMISSION_DENIED'}}]",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi, i have swelling in the leg"
+    }
+  ],
+  "retrieval_statistics": []
+}

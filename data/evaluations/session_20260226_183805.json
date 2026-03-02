@@ -1,0 +1,98 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T18:34:50.588618",
+    "end_time": "2026-02-26T18:38:05.492470",
+    "total_turns": 7,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Tension Headache\nCONFIDENCE: 0.60\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Tension Headache (0.60)\nDIFFERENTIAL_2: Migraine (0.50)\nDIFFERENTIAL_3: Pakshaghata (Stroke) (0.20)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T18:35:48.926540",
+      "user_input": "hi, i have headache",
+      "assistant_response": "What is the nature of the pain – is it pricking, throbbing, or constant?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi, i have headache"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T18:36:00.682853",
+      "user_input": "throbbing",
+      "assistant_response": "Where in your head do you experience the throbbing?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "throbbing"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T18:36:21.116579",
+      "user_input": "left side of my head",
+      "assistant_response": "Does the pain worsen with sunrise and decrease with sunset?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "left side of my head"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T18:37:09.554622",
+      "user_input": "yes, at night it decreases",
+      "assistant_response": "Have you experienced any triggers that seem to initiate the headache, such as specific foods, stress, or changes in weather?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "yes, at night it decreases"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T18:37:43.488820",
+      "user_input": "no, but alot of stress at work",
+      "assistant_response": "The headache may be due to tension, possibly related to work stress. A migraine is also a possibility. While less likely, a more serious cause like stroke cannot be completely ruled out based on the information available. \n\nThere is some uncertainty in determining the exact cause. Further evaluation could help clarify whether this is a simple tension headache or something else.\n\nWould you like to discuss safe remedies and lifestyle adjustments that may provide relief?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no, but alot of stress at work"
+    },
+    {
+      "turn_number": 6,
+      "timestamp": "2026-02-26T18:37:53.381872",
+      "user_input": "yes",
+      "assistant_response": "Before I suggest remedies, are you currently on any medicines, or do you have liver disease, kidney disease, hypertension, or diabetes?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "yes"
+    },
+    {
+      "turn_number": 7,
+      "timestamp": "2026-02-26T18:38:05.492247",
+      "user_input": "no",
+      "assistant_response": "1.  Lifestyle adjustments (vihara) and diet (ahara) are foundational to Ayurvedic treatment.\n2.  Avoid causative factors (nidana parivarjana) as a first step in treatment.\n3.  Consider *Murdhataila* (medicated oil for the head) or *Shirolepa* (herbal paste applied to the head) as a gentle therapy to provide relief.\n4.  Ensure adequate sleep to prevent headache and fatigue.",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    }
+  ],
+  "retrieval_statistics": []
+}

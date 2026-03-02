@@ -1,0 +1,170 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T16:11:44.210402",
+    "end_time": "2026-02-26T16:26:31.555356",
+    "total_turns": 13,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Vata Imbalance (Vata Prakopa)\nCONFIDENCE: 0.55\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Vata Imbalance (Vata Prakopa) (0.65)\nDIFFERENTIAL_2: Pitta Imbalance (Pitta Prakopa) (0.25)\nDIFFERENTIAL_3: Kapha Imbalance (Kapha Prakopa) (0.10)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T16:12:24.191004",
+      "user_input": "hi, i have headache",
+      "assistant_response": "To provide an accurate Ayurvedic assessment, could you share your age and gender?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi, i have headache"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T16:12:34.739834",
+      "user_input": "i am 66 male",
+      "assistant_response": "What are your typical dietary habits?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i am 66 male"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T16:13:06.250392",
+      "user_input": "i eat 3 times a day- only home cooked warm food. usually rice dal chapati ",
+      "assistant_response": "What other vegetables are regularly included in your diet?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i eat 3 times a day- only home cooked warm food. usually rice dal chapati "
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T16:14:27.895696",
+      "user_input": "all kinds- leafy veggies, potatos, tomatos, beans",
+      "assistant_response": "What is the typical intensity of your headaches – mild, moderate, or severe?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "all kinds- leafy veggies, potatos, tomatos, beans"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T16:14:47.315624",
+      "user_input": "moderate, its bareable, but i dont like the pain",
+      "assistant_response": "Does the pain worsen with sunrise and lessen with sunset?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "moderate, its bareable, but i dont like the pain"
+    },
+    {
+      "turn_number": 6,
+      "timestamp": "2026-02-26T16:16:55.483969",
+      "user_input": "yes, at night if i sleep , by morning it goes away",
+      "assistant_response": "Do you experience any digestive issues such as bloating, constipation, or diarrhea?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "yes, at night if i sleep , by morning it goes away"
+    },
+    {
+      "turn_number": 7,
+      "timestamp": "2026-02-26T16:17:28.023537",
+      "user_input": "constipation yes",
+      "assistant_response": "What is your typical sleep schedule – including bedtime and wake-up time?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "constipation yes"
+    },
+    {
+      "turn_number": 8,
+      "timestamp": "2026-02-26T16:23:34.009607",
+      "user_input": "i wake up at 6 am, sleep again in the afternoon 2 pm and get up again at 4 , and sleep at night by 10 pm",
+      "assistant_response": "Do you experience any nasal congestion or discharge accompanying your headaches?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i wake up at 6 am, sleep again in the afternoon 2 pm and get up again at 4 , and sleep at night by 10 pm"
+    },
+    {
+      "turn_number": 9,
+      "timestamp": "2026-02-26T16:23:43.334451",
+      "user_input": "no",
+      "assistant_response": "What is your emotional state generally – are you prone to anger, anxiety, or do you maintain a calm disposition?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 10,
+      "timestamp": "2026-02-26T16:24:13.174208",
+      "user_input": "i get angry easily at times",
+      "assistant_response": "Do you experience dryness in your mouth or skin?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i get angry easily at times"
+    },
+    {
+      "turn_number": 11,
+      "timestamp": "2026-02-26T16:24:37.766035",
+      "user_input": "yes, my skin is dry",
+      "assistant_response": "How long have you been experiencing constipation?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "yes, my skin is dry"
+    },
+    {
+      "turn_number": 12,
+      "timestamp": "2026-02-26T16:25:24.275206",
+      "user_input": "its been few years now, i dont remember ",
+      "assistant_response": "What types of oils do you use for cooking and for skin application?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "its been few years now, i dont remember "
+    },
+    {
+      "turn_number": 13,
+      "timestamp": "2026-02-26T16:26:31.554518",
+      "user_input": "coconut oil for everythinh",
+      "assistant_response": "Uncertain diagnosis; in-person medical evaluation is recommended.\nNo treatment protocol will be provided at this confidence level.",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "coconut oil for everythinh"
+    }
+  ],
+  "retrieval_statistics": []
+}

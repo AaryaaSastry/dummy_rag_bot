@@ -1,0 +1,74 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T18:27:38.285186",
+    "end_time": "2026-02-26T18:29:55.776010",
+    "total_turns": 5,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Otitis Media (Ear Infection)\nCONFIDENCE: 0.60\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Otitis Media (Ear Infection) (0.60)\nDIFFERENTIAL_2: Musculoskeletal Pain (Leg) (0.50)\nDIFFERENTIAL_3: Viral Illness (Generalized Pain) (0.40)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T18:27:50.285036",
+      "user_input": "hi ihave ear pain and leg pain",
+      "assistant_response": "Is the leg pain radiating from your lower back down the back of your leg, or is it a more generalized pain?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi ihave ear pain and leg pain"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T18:28:05.669863",
+      "user_input": "no, its general",
+      "assistant_response": "Is the leg pain accompanied by numbness or tingling?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no, its general"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T18:28:19.603495",
+      "user_input": "no",
+      "assistant_response": "Is the ear pain accompanied by discharge?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T18:28:26.816164",
+      "user_input": "no",
+      "assistant_response": "When did the ear pain begin?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T18:28:52.528081",
+      "user_input": "2 days back ",
+      "assistant_response": "The reported symptoms suggest a possible ear infection, given the ear pain experienced for two days. Leg pain is also present, but its cause is less clear. It could be a separate issue or related to a general body discomfort. \n\nThere is some uncertainty regarding the exact cause of these symptoms. A viral illness could also be considered. \n\nWould you like to discuss safe remedies and lifestyle guidance that may be helpful?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "2 days back "
+    }
+  ],
+  "retrieval_statistics": []
+}

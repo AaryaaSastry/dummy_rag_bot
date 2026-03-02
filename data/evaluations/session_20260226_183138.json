@@ -1,0 +1,62 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T18:30:25.250194",
+    "end_time": "2026-02-26T18:31:38.096328",
+    "total_turns": 4,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": false
+  },
+  "safety_alerts": [],
+  "diagnosis": null,
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T18:30:45.966944",
+      "user_input": "hi, i have headache",
+      "assistant_response": "What are the characteristics of the pain—is it pricking, throbbing, or a different sensation?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi, i have headache"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T18:31:02.202348",
+      "user_input": "it is a pricking pain",
+      "assistant_response": "Is the pain localized to one side of the head, or is it felt throughout?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "it is a pricking pain"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T18:31:12.088538",
+      "user_input": "yes, only left",
+      "assistant_response": "What time of day does the pain typically begin?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "yes, only left"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T18:31:32.793181",
+      "user_input": "constant pain from past 2 days",
+      "assistant_response": "Are there any associated symptoms, such as nausea, vomiting, or sensitivity to light?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "constant pain from past 2 days"
+    }
+  ],
+  "retrieval_statistics": []
+}

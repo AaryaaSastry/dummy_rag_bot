@@ -1,0 +1,74 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T17:24:15.123443",
+    "end_time": "2026-02-26T18:05:52.461501",
+    "total_turns": 5,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Otitis Media (Middle Ear Infection)\nCONFIDENCE: 0.60\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Otitis Media (Middle Ear Infection) (0.60)\nDIFFERENTIAL_2: Earwax Impaction (0.40)\nDIFFERENTIAL_3: Referred Pain (e.g., from Temporomandibular Joint - TMJ) (0.30)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T17:59:39.524435",
+      "user_input": "i have ear pain",
+      "assistant_response": "Is there any discharge from your ear?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i have ear pain"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T18:00:09.754195",
+      "user_input": "no",
+      "assistant_response": "What have you recently avoided eating or doing that is part of your routine?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T18:04:11.983595",
+      "user_input": "nothing, i eat everything",
+      "assistant_response": "What is your typical daily routine regarding sleep and physical activity?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "nothing, i eat everything"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T18:04:46.464973",
+      "user_input": "i get up at 7 am and sleep around 11:30 pm",
+      "assistant_response": "What is your diet like on a typical day?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i get up at 7 am and sleep around 11:30 pm"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T18:05:29.684333",
+      "user_input": "i usually have fruits when ever i feel hungry",
+      "assistant_response": "Ear pain in a child of this age may be due to a middle ear infection, though other possibilities exist. It’s also possible the pain could be related to a buildup of earwax. There is some uncertainty, as there is no ear discharge reported. \n\nWould you like to discuss safe remedies and lifestyle guidance that may be helpful?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i usually have fruits when ever i feel hungry"
+    }
+  ],
+  "retrieval_statistics": []
+}

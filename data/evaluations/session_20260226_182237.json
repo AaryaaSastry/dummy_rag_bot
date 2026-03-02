@@ -1,0 +1,86 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T18:20:49.739055",
+    "end_time": "2026-02-26T18:22:37.437962",
+    "total_turns": 6,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Vataja Shiroroga\nCONFIDENCE: 0.60\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Vataja Shiroroga (Vata-dominant headache) (0.60)\nDIFFERENTIAL_2: Suryavarta (Sun-related headache) (0.40)\nDIFFERENTIAL_3: Ear Infection (Otitis Media/Externa) (0.30)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T18:21:00.561989",
+      "user_input": "hi, i have headache",
+      "assistant_response": "What are the characteristics of the pain—is it pricking, throbbing, or a different sensation?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi, i have headache"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T18:21:21.482013",
+      "user_input": "throbbing",
+      "assistant_response": "Where is the location of the throbbing pain?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "throbbing"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T18:21:29.900975",
+      "user_input": "ear",
+      "assistant_response": "Is there any discharge from the ear?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "ear"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T18:21:37.618553",
+      "user_input": "no",
+      "assistant_response": "What is your typical daily routine—specifically, regarding sleep and meals?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T18:22:10.251685",
+      "user_input": "i sleep at 11pm get up by 7",
+      "assistant_response": "A throbbing headache near the ear suggests a possible imbalance of Vata dosha, which in Ayurveda is often linked to pain that worsens with cold or dryness. However, other possibilities exist. Pain patterns related to sunrise and sunset should be explored to assess for a condition called Suryavarta. An ear issue causing referred pain is also a consideration, though discharge is not currently reported. \n\nThere is some uncertainty in determining the exact cause at this stage.\n\nWould you like to discuss safe remedies and lifestyle adjustments that may provide relief?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i sleep at 11pm get up by 7"
+    },
+    {
+      "turn_number": 6,
+      "timestamp": "2026-02-26T18:22:37.437463",
+      "user_input": "tes",
+      "assistant_response": "Please let me know if you need anything else. Goodbye!",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "tes"
+    }
+  ],
+  "retrieval_statistics": []
+}

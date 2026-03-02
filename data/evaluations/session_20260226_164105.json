@@ -1,0 +1,98 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T16:32:55.779124",
+    "end_time": "2026-02-26T16:41:05.092942",
+    "total_turns": 7,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Vata Imbalance (Ear & Head)\nCONFIDENCE: 0.55\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Vata Imbalance (Ear & Head) (0.75)\nDIFFERENTIAL_2: Localized Ear Infection (Early Stage) (0.60)\nDIFFERENTIAL_3: Dental/Temporomandibular Joint (TMJ) Referral (0.40)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T16:33:19.418695",
+      "user_input": "hi,i have headache and swelling in my ears",
+      "assistant_response": "What is the nature of the pain in your ears – is it a pricking sensation, a splitting pain, or something else?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi,i have headache and swelling in my ears"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T16:33:45.527658",
+      "user_input": "its a pricking sensation ",
+      "assistant_response": "When did the ear swelling begin?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "its a pricking sensation "
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T16:35:04.633577",
+      "user_input": "2 days back",
+      "assistant_response": "Is there any discharge from your ear?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "2 days back"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T16:36:01.641002",
+      "user_input": "no",
+      "assistant_response": "What other symptoms accompany the headache?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T16:37:55.091171",
+      "user_input": "just the ear pain",
+      "assistant_response": "Is the headache worsened by cold or dry conditions?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "just the ear pain"
+    },
+    {
+      "turn_number": 6,
+      "timestamp": "2026-02-26T16:39:51.940479",
+      "user_input": "dry ",
+      "assistant_response": "What makes the ear pain worse – exposure to cold air, or a feeling of internal dryness?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "dry "
+    },
+    {
+      "turn_number": 7,
+      "timestamp": "2026-02-26T16:41:05.092154",
+      "user_input": "cold air",
+      "assistant_response": "Uncertain diagnosis; in-person medical evaluation is recommended.\nNo treatment protocol will be provided at this confidence level.",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "cold air"
+    }
+  ],
+  "retrieval_statistics": []
+}

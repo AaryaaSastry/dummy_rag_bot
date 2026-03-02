@@ -1,0 +1,74 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T17:12:43.881394",
+    "end_time": "2026-02-26T17:23:45.666233",
+    "total_turns": 5,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Ear Infection (Karna Shula)\nCONFIDENCE: 0.55\nUNCERTAINTY: moderate\nDIFFERENTIAL_1: Ear Infection (Karna Shula) (0.65)\nDIFFERENTIAL_2: Vata Imbalance (Related to Dietary Change) (0.55)\nDIFFERENTIAL_3: Dental/Temporomandibular Joint (TMJ) Pain Referred to Ear (0.40)",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T17:13:53.894042",
+      "user_input": "hi i have ear pain",
+      "assistant_response": "Is there any discharge from your ear?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi i have ear pain"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T17:14:09.475264",
+      "user_input": "no",
+      "assistant_response": "What have you recently avoided eating or doing that is part of your routine?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T17:14:39.560726",
+      "user_input": "i started omad ",
+      "assistant_response": "When did you begin practicing one meal a day?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i started omad "
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T17:16:55.783250",
+      "user_input": "2 weeks, but i have done it previously also",
+      "assistant_response": "What other dietary changes have you made concurrently with starting one meal a day?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "2 weeks, but i have done it previously also"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T17:19:19.294485",
+      "user_input": "none, i eatwhat i normally eat, but just 2 times",
+      "assistant_response": "Is the ear pain accompanied by any fullness or a sensation of pressure?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "none, i eatwhat i normally eat, but just 2 times"
+    }
+  ],
+  "retrieval_statistics": []
+}

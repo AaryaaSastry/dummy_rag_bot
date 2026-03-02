@@ -1,0 +1,278 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T16:47:41.392343",
+    "end_time": "2026-02-26T17:12:15.881724",
+    "total_turns": 22,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": true
+  },
+  "safety_alerts": [],
+  "diagnosis": "DIAGNOSIS: Escalation advised\nREASONING: Red flags present: severe_or_worst_pain, functional_loss",
+  "conversation_turns": [
+    {
+      "turn_number": 1,
+      "timestamp": "2026-02-26T16:48:21.994290",
+      "user_input": "hi i have swelling in my leg",
+      "assistant_response": "To provide an accurate Ayurvedic assessment, could you share your age and gender?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "hi i have swelling in my leg"
+    },
+    {
+      "turn_number": 2,
+      "timestamp": "2026-02-26T16:49:05.985175",
+      "user_input": "22 male",
+      "assistant_response": "What factors, such as diet or activity level, do you believe may be contributing to the swelling in your leg?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "22 male"
+    },
+    {
+      "turn_number": 3,
+      "timestamp": "2026-02-26T16:50:30.002836",
+      "user_input": "no idea",
+      "assistant_response": "What is your typical daily routine, including your activity level and sleep patterns?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no idea"
+    },
+    {
+      "turn_number": 4,
+      "timestamp": "2026-02-26T16:50:55.896778",
+      "user_input": "i work at an it company so its mostly sitting",
+      "assistant_response": "What is the nature of the swelling – is it hard or soft, painful or painless, and does it feel cold or warm to the touch?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i work at an it company so its mostly sitting"
+    },
+    {
+      "turn_number": 5,
+      "timestamp": "2026-02-26T16:52:54.794050",
+      "user_input": "its hard and it feels warm to touch",
+      "assistant_response": "Does the swelling worsen at any specific time of day?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "its hard and it feels warm to touch"
+    },
+    {
+      "turn_number": 6,
+      "timestamp": "2026-02-26T16:53:45.213471",
+      "user_input": "no",
+      "assistant_response": "Have you experienced any recent injuries or trauma to the leg?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 7,
+      "timestamp": "2026-02-26T16:55:09.155949",
+      "user_input": "i did meet with an accident but nothing major happened",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nConsidering the recent accident and characteristics of the swelling, further investigation is necessary to rule out a vascular event. Do you have any history of high blood pressure, heart conditions, or blood clotting disorders?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i did meet with an accident but nothing major happened"
+    },
+    {
+      "turn_number": 8,
+      "timestamp": "2026-02-26T16:56:43.272264",
+      "user_input": "i have low bp, but its nothing serious, its heriditry ",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended.\n\nBased on the differential report, Vataj Raktagata Vata is the most likely consideration, though uncertainty remains. \n\nConsidering the recent accident, does the swelling present with any discoloration or changes in skin temperature beyond warmth?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "i have low bp, but its nothing serious, its heriditry "
+    },
+    {
+      "turn_number": 9,
+      "timestamp": "2026-02-26T16:58:32.926705",
+      "user_input": "no",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended.\n\nGiven the differential report indicating Vataj Raktagata Vata as the most likely consideration, and acknowledging the uncertainty and presence of red flags, can you describe the nature of the accident in more detail – specifically, what part of the leg was impacted and what type of impact occurred?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 10,
+      "timestamp": "2026-02-26T17:00:00.267326",
+      "user_input": "ankle",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended.\n\nGiven the differential report, and focusing on Vataj Raktagata Vata, can you describe the nature of the impact to your ankle during the accident – was it a twisting injury, a direct blow, or something else?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "ankle"
+    },
+    {
+      "turn_number": 11,
+      "timestamp": "2026-02-26T17:02:11.273172",
+      "user_input": "twisting ",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended.\n\nGiven the differential report and focus on Vataj Raktagata Vata, can you further describe any sensations accompanying the swelling, such as tingling, numbness, or shooting pain?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "twisting "
+    },
+    {
+      "turn_number": 12,
+      "timestamp": "2026-02-26T17:02:34.661151",
+      "user_input": "no",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the differential report and focus on Vataj Raktagata Vata, is the pain constant, or does it come and go?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no"
+    },
+    {
+      "turn_number": 13,
+      "timestamp": "2026-02-26T17:02:59.508583",
+      "user_input": "constant ",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the constant pain and differential report focusing on Vataj Raktagata Vata, can you rate the intensity of the pain on a scale of 1 to 10, with 1 being mild and 10 being the most severe pain imaginable?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "constant "
+    },
+    {
+      "turn_number": 14,
+      "timestamp": "2026-02-26T17:04:24.116979",
+      "user_input": "6",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the pain rating of 6 out of 10, has the pain changed in intensity since the accident, or has it remained consistently at this level?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "6"
+    },
+    {
+      "turn_number": 15,
+      "timestamp": "2026-02-26T17:04:45.185012",
+      "user_input": "yes",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended.\n\nSince the pain has changed in intensity since the accident, can you describe how the pain has changed – has it increased, decreased, or fluctuated?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "yes"
+    },
+    {
+      "turn_number": 16,
+      "timestamp": "2026-02-26T17:05:25.429595",
+      "user_input": "no pain after the accident, but recetly it started",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the recent onset of pain following an initial period without pain, can you describe any activities or changes in routine that may have coincided with the start of the pain?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no pain after the accident, but recetly it started"
+    },
+    {
+      "turn_number": 17,
+      "timestamp": "2026-02-26T17:06:42.483808",
+      "user_input": "it just started randomly ",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the random onset of pain following the initial absence of symptoms, can you describe if any specific movements or positions exacerbate the pain?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "it just started randomly "
+    },
+    {
+      "turn_number": 18,
+      "timestamp": "2026-02-26T17:07:46.927436",
+      "user_input": "walking or standing for a long time can be painful",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven that walking or standing for extended periods exacerbates the pain, is the pain localized to the ankle, or does it radiate to other areas of the leg or foot?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "walking or standing for a long time can be painful"
+    },
+    {
+      "turn_number": 19,
+      "timestamp": "2026-02-26T17:08:19.130791",
+      "user_input": "no just that place",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the pain is localized to the ankle and is exacerbated by walking or standing, can you describe the quality of the pain – is it sharp, dull, aching, or burning?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no just that place"
+    },
+    {
+      "turn_number": 20,
+      "timestamp": "2026-02-26T17:09:37.790586",
+      "user_input": "same pain",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the consistent description of the pain, can you clarify if the pain feels like it is radiating anywhere else, even slightly?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "same pain"
+    },
+    {
+      "turn_number": 21,
+      "timestamp": "2026-02-26T17:10:10.284505",
+      "user_input": "no, it doesnt ",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is recommended. \n\nGiven the localized pain in the ankle that is exacerbated by walking or standing, and does not radiate, can you describe if the pain is constant, or does it come and go?",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "no, it doesnt "
+    },
+    {
+      "turn_number": 22,
+      "timestamp": "2026-02-26T17:10:49.121097",
+      "user_input": "constant",
+      "assistant_response": "Red flags are present. An in-person medical evaluation is\n[Error during generation: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]",
+      "chunks_retrieved": 0,
+      "safety_check": {
+        "is_safe": true,
+        "matched_risks": []
+      },
+      "retrieval_query": "constant"
+    }
+  ],
+  "retrieval_statistics": []
+}

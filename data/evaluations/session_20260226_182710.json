@@ -1,0 +1,13 @@
+{
+  "session_summary": {
+    "start_time": "2026-02-26T18:25:25.221983",
+    "end_time": "2026-02-26T18:27:10.068450",
+    "total_turns": 0,
+    "total_safety_alerts": 0,
+    "diagnosis_completed": false
+  },
+  "safety_alerts": [],
+  "diagnosis": null,
+  "conversation_turns": [],
+  "retrieval_statistics": []
+}
